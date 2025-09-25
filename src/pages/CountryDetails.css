@@ -1,0 +1,61 @@
+.details-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;      
+  background: linear-gradient(180deg, #f8fafc, #e8f0eb);
+  padding: 2rem;
+}
+
+.details-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.details-flag {
+  width: 100%;
+  max-width: 320px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.details-name {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--brand-text);
+  margin-bottom: 1.2rem;
+}
+
+.details-card p {
+  margin: 0.6rem 0;
+  font-size: 1rem;
+  color: var(--brand-text);
+}
+
+.details-card strong {
+  color: var(--brand-text);
+}
+
+.details-card a {
+  color: var(--brand-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.details-card a:hover {
+  text-decoration: underline;
+}
+
+.details-collection-link {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}

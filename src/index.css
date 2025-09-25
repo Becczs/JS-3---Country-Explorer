@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+
+
+:root {
+  --brand-text: rgb(20, 50, 8);
+  --brand-accent: rgb(248, 151, 33);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-text);
+
+}
+
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.btn-brand {
+  background-color: var(--brand-accent);
+  color: var(--brand-text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.btn-brand:hover {
+  background-color: rgb(230, 130, 20);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn-brand:active {
+  transform: scale(0.95);
+}
+
+.btn-primary {
+  background-color: rgb(67, 110, 67);
+  color: #fff;
+}
+.btn-secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgb(67, 110, 67);
+  color: rgb(67, 110, 67);
+}
+
+
+.back-btn {
+  position: fixed;
+  top: 1.2rem;
+  left: 1.2rem;
+  z-index: 1000;
+
+  background: rgba(255,255,255,0.6);
+  color: rgb(67,110,67);
+  border: 1px solid rgb(67,110,67);
+  border-radius: 16px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  backdrop-filter: blur(6px);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.back-btn:hover {
+  background: rgb(67,110,67);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}

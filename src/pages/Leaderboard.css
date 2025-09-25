@@ -1,0 +1,55 @@
+.leaderboard-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.leaderboard-container h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--brand-text);
+}
+
+.leaderboard-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.leaderboard-section {
+  flex: 1;
+  text-align: left;
+}
+
+.leaderboard-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.3rem;
+  color: var(--brand-text);
+}
+
+.leaderboard-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leaderboard-section li {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+.leaderboard-section li:last-child {
+  border-bottom: none;
+}
+
+.empty {
+  font-size: 0.9rem;
+  color: #777;
+}
